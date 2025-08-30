@@ -1,0 +1,22 @@
+.pokelist_s{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top:10px ;
+    justify-content: center;
+}
+
+
+
+.pokebuttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:70px;
+    gap:20px;
+}
+
+button{
+    width:90px;
+    height: 30px;
+}

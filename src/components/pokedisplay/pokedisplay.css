@@ -1,0 +1,20 @@
+.pokedisplay{
+    flex-basis: 19%;
+    display: flex ;
+    margin-top:50px;
+    justify-content: center;
+   
+}
+.pokedisplay:hover{
+    background-color: antiquewhite;
+}
+#image{
+    display: flex;
+    height: 200px;
+}
+
+.name{font-size: 30px;
+letter-spacing: 4px;
+text-decoration: none;
+}
+
